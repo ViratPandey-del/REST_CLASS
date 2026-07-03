@@ -1,0 +1,32 @@
+{
+  "name": "rest-class",
+  "version": "1.0.0",
+  "description": "A RESTful CRUD application built using Express.js, EJS, UUID, Method Override, HTML, CSS, and JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "crud",
+    "rest-api",
+    "ejs",
+    "javascript",
+    "uuid",
+    "method-override"
+  ],
+  "author": "Virat Pandey",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "method-override": "^3.0.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
